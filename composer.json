@@ -1,0 +1,13 @@
+{
+    "name": "autowire-interop/project",
+    "description": "The autowire-interop project.",
+    "type": "project",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Paul M. Jones",
+            "email": "pmjones@pmjones.io"
+        }
+    ],
+    "require": {}
+}
